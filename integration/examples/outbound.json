@@ -1,1 +1,7 @@
-{}
+{
+  "requestId": "123e4567-e89b-12d3-a456-426614174000",
+  "travelerRef": "TRAVELER-001",
+  "startDate": "2026-02-10",
+  "endDate": "2026-02-13",
+  "status": "APPROVED"
+}

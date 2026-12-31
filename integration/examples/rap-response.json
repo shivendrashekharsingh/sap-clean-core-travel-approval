@@ -1,0 +1,11 @@
+{
+  "value": [
+    {
+      "RequestUUID": "123e4567-e89b-12d3-a456-426614174000",
+      "TravelerRef": "TRAVELER-001",
+      "StartDate": "2026-02-10",
+      "EndDate": "2026-02-13",
+      "Status": "A"
+    }
+  ]
+}
